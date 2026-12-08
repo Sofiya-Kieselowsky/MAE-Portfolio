@@ -294,7 +294,7 @@ main {
 .project-card img {
   width: 100%;
   aspect-ratio: 3 / 2;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
   border-radius: 4px;
   background: $surface;
@@ -379,8 +379,9 @@ main {
   left: 50%;
   transform: translateX(-50%);
   aspect-ratio: 3 / 2;
-  object-fit: cover;
+  object-fit: contain;
   border-radius: 4px;
+  background: $surface;
   margin-bottom: $s-5;
 }
 
