@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Bridge Design 
-description: Class project design proposal for a small bridge
+description: Class project design proposal for a lightweight pedestrian bridge
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/bridge_image.jpg
 imagealt: ENGRD 2020 bridge design portfolio project
