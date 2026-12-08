@@ -7,13 +7,11 @@
 
 
 # Site Settings
-title                    : Your Name
-name                     : Your Name
+title                    : Home
+name                     : Sofiya Kieselowsky
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
-description              : "Mechanical engineering student at Cornell. [What you like working on.]"
-
-# Theme and Style
+description              : "Mechanical Engineering student and undergraduate researcher at Cornell University"
 theme: jekyll-theme-minimal
 color_scheme: light # light/default, dark, aqua, or desert
 

@@ -5,6 +5,5 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+My main research interests aircraft and spacecraft design and applications of additive manufacturing. I enjoy working on 3D printing projects and studying spacecraft propulsion systems, and I would love to expand my research on satellite propulsion to broader applications through an internship or additional research opportunities.   
+

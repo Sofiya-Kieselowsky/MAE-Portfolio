@@ -3,30 +3,24 @@ layout: project
 title: Automobile Air-Conditioning System Analysis 
 description: Class project comparing the performance of R-134a refrigerant compared to R-1234yf refrigerant
 featured: false   # change to true to always show this project on your home page
-image: 
+image: /assets/images/cycle_bw_new.svg
+imagealt: ENGRD 2210 automobile air-conditioning system analysis portfolio
 ---
 
-> 📄 **** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.\
+For this ENGRD 2210: Thermodynamics assignment, I analyzed the performance difference between using two types of refrigerants in a simple automobile system and identified some of the system components that would need to be adjusted in order to accommodate using a new type of refrigerant. The system consists of an evaporator, compressor, condenser, and an expansion valve, and the two refrigerant types that I compared were R-134a and R-1234yf, using R-134a as the initial refrigerant. 
 
-As part of a class project...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+![ENGRD 2210 portfolio page 1]({{ "/assets/images/ENGRD-2210-Portfolio--1.jpg" | relative_url }})
 
+![ENGRD 2210 portfolio page 2]({{ "/assets/images/ENGRD-2210-Portfolio--2.jpg" | relative_url }})
 
-Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+![ENRGD 2210 portfolio page 3]({{ "/assets/images/ENGRD-2210-Portfolio--3.jpg" | relative_url }})
 
+![ENRGD 2210 portfolio page 4]({{ "/assets/images/ENGRD-2210-Portfolio--4.jpg" | relative_url }})
 
-This is how I solved the problem:
+![ENRGD 2210 portfolio page 5]({{ "/assets/images/ENGRD-2210-Portfolio--5.jpg" | relative_url }})
 
-```python
-import numpy as np
-import matplotlib.pyplot as plt
+![ENRGD 2210 portfolio page 6]({{ "/assets/images/ENGRD-2210-Portfolio--6.jpg" | relative_url }})
 
-x = np.linspace(0, 10, 500)
-plt.plot(x, np.sin(x), label="sin(x)")
-plt.plot(x, np.cos(x), label="cos(x)")
-plt.legend()
-```
+![ENRGD 2210 portfolio page 7]({{ "/assets/images/ENGRD-2210-Portfolio--7.jpg" | relative_url }})
 
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
-
-
+![ENRGD 2210 portfolio page 8]({{ "/assets/images/ENGRD-2210-Portfolio--8.jpg" | relative_url }})
